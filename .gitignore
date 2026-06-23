@@ -1,0 +1,16 @@
+# Mengabaikan folder dependency Node.js (sumber utama file gendut)
+node_modules/
+frontend/node_modules/
+server/node_modules/
+
+# Mengabaikan virtual environment Python
+venv/
+backend/venv/
+
+# Mengabaikan file environment / credentials sensitif
+.env
+server/.env
+
+# Mengabaikan file sampah OS
+.DS_Store
+Thumbs.db
